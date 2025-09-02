@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Aisha Verma",
+    "specialty": "Cardiology",
+    "degrees": [
+      "MBBS",
+      "MD"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Dr. Alex",
+    "specialty": "Dentist",
+    "degrees": [
+      "MBBS",
+      "MD"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Dr. Patel",
+    "specialty": "Orthopedics",
+    "degrees": [
+      "MBBS",
+      "MD"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Dr. Amit Shah",
+    "specialty": "Pediatrician",
+    "degrees": [
+      "MBBS",
+      "MD"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Dr. Power",
+    "specialty": "Pediatrician",
+    "degrees": [
+      "MBBS",
+      "MD"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dr. Smith",
+    "specialty": "Orthopedics",
+    "degrees": [
+      "MBBS",
+      "MS"
+    ]
+  }
+]
